@@ -1,1 +1,1 @@
-const stripe = require('stripe')('REMOVED_KEY');
+const stripe = require('stripe')('');
